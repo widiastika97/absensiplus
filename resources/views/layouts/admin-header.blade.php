@@ -1,11 +1,11 @@
 <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-30 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-3">
-            <div class="p-2 bg-slate-900 rounded-xl text-white shadow-sm">
-                <i class="fa-solid fa-gauge-high"></i>
+            <div class="p-1.5 bg-slate-900 rounded-xl text-white shadow-sm overflow-hidden">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo KamiHadir" class="w-7 h-7 object-contain">
             </div>
             <div>
-                <h1 class="text-sm font-bold text-slate-900 leading-tight">Absenplus+ <span class="text-indigo-600">Admin</span></h1>
+                <span class="text-indigo-600">Admin</span></h1>
                 <p class="text-[10px] text-slate-500">{{ auth('karyawan')->user()->nama }} &bull; {{ auth('karyawan')->user()->role->nama_role ?? '' }}</p>
             </div>
         </div>

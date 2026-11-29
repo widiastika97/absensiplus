@@ -1,12 +1,14 @@
 <header class="bg-white/90 backdrop-blur border-b border-slate-200 sticky top-0 z-30 shadow-sm">
     <div class="max-w-6xl mx-auto px-3 sm:px-4 py-3 sm:py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-2.5 sm:gap-3">
-            <div class="w-9 h-9 sm:w-10 sm:h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white text-base sm:text-lg shadow-md shadow-blue-600/20 shrink-0">
-                <i class="fa-solid fa-fingerprint"></i>
-            </div>
-            <div>
-                <h1 class="text-xs sm:text-sm font-bold text-slate-900 leading-tight">Absenplus+</h1>
-                <p class="text-[10px] sm:text-[11px] text-slate-500">Karyawan</p>
+            <div class="flex items-center gap-2 sm:gap-3">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo KamiHadir" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-md shadow-blue-600/20 shrink-0 object-contain bg-white border border-slate-200">
+                <div>
+                    <h1 class="text-xs sm:text-sm font-bold text-slate-900 leading-tight flex items-center">
+                        <img src="{{ asset('images/logo.png') }}" alt="KamiHadir" class="h-5 sm:h-6 w-auto">
+                    </h1>
+                    <p class="text-[10px] sm:text-[11px] text-slate-500">Karyawan</p>
+                </div>
             </div>
         </div>
 
