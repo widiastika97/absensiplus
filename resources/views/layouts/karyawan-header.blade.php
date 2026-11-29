@@ -7,11 +7,8 @@
                     <img 
                         src="{{ asset('public/images/logo-with-text.png') }}" 
                         alt="KamiHadir" 
-                        class="h-8 object-contain"
+                        class="h-10 object-contain"
                     >
-                    <span class="text-xs sm:text-sm font-bold text-slate-900 leading-tight">
-                        Karyawan
-                    </span>
                 </div>
             </div>
         </div>

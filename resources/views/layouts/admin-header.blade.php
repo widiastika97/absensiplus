@@ -4,7 +4,7 @@
             <img 
                 src="{{ asset('public/images/logo.png') }}"
                 alt="Logo KamiHadir"
-                class="h-8 object-contain border border-gray-300 rounded-md p-1"
+                class="h-10 object-contain border border-gray-300 rounded-md p-1"
             />
             <div>
                 <span class="text-indigo-600">Admin</span></h1>
