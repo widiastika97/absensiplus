@@ -2,7 +2,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-3">
             <div class="p-1.5 bg-slate-900 rounded-xl text-white shadow-sm overflow-hidden">
-                <img src="{{ asset('images/logo.png') }}" alt="Logo KamiHadir" class="w-7 h-7 object-contain">
+                <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-7 h-7 object-contain">
             </div>
             <div>
                 <span class="text-indigo-600">Admin</span></h1>

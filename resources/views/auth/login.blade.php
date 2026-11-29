@@ -7,7 +7,7 @@
     <div class="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-7 space-y-6">
         <div class="text-center space-y-2">
             <div class="w-14 h-14 mx-auto rounded-2xl flex items-center justify-center shadow-lg shadow-blue-600/30 overflow-hidden bg-white border border-slate-200">
-                <img src="{{ asset('images/logo.png') }}" alt="Logo KamiHadir" class="w-full h-full object-contain"
+                <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-full h-full object-contain"
                     onerror="this.closest('div').classList.add('bg-blue-600','text-white'); this.outerHTML='<i class=&quot;fa-solid fa-fingerprint text-2xl&quot;></i>';">
             </div>
             {{-- <h1 class="text-xl font-bold text-slate-900">Absenplus+</h1> --}}
