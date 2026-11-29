@@ -2,7 +2,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-3">
             <img 
-                src="{{ asset('public/images/logo-with-text.png') }}"
+                src="{{ asset('public/images/logo.png') }}"
                 alt="Logo KamiHadir"
                 class="w-7 h-7 object-contain border border-gray-300 rounded-md p-1"
             />

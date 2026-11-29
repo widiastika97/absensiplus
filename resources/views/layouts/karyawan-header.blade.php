@@ -3,11 +3,15 @@
         <div class="flex items-center gap-2.5 sm:gap-3">
             <div class="flex items-center gap-2 sm:gap-3">
                 {{-- <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-md shadow-blue-600/20 shrink-0 object-contain bg-white border border-slate-200"> --}}
-                <div>
-                    <h1 class="text-xs sm:text-sm font-bold text-slate-900 leading-tight flex items-center">
-                        <img src="{{ asset('public/images/logo-with-text.png') }}" alt="KamiHadir" class="h-5 sm:h-6 w-auto">
-                    </h1>
-                    <p class="text-[10px] sm:text-[11px] text-slate-500">Karyawan</p>
+                <div class="flex items-center gap-2">
+                    <img 
+                        src="{{ asset('public/images/logo.png') }}" 
+                        alt="KamiHadir" 
+                        class="h-7 w-7 object-contain border border-gray-200 rounded-md p-1"
+                    >
+                    <span class="text-xs sm:text-sm font-bold text-slate-900 leading-tight">
+                        Karyawan
+                    </span>
                 </div>
             </div>
         </div>
