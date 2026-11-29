@@ -2,10 +2,10 @@
     <div class="max-w-6xl mx-auto px-3 sm:px-4 py-3 sm:py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-2.5 sm:gap-3">
             <div class="flex items-center gap-2 sm:gap-3">
-                <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-md shadow-blue-600/20 shrink-0 object-contain bg-white border border-slate-200">
+                {{-- <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-md shadow-blue-600/20 shrink-0 object-contain bg-white border border-slate-200"> --}}
                 <div>
                     <h1 class="text-xs sm:text-sm font-bold text-slate-900 leading-tight flex items-center">
-                        <img src="{{ asset('public/images/logo.png') }}" alt="KamiHadir" class="h-5 sm:h-6 w-auto">
+                        <img src="{{ asset('public/images/logo-with-text.png') }}" alt="KamiHadir" class="h-5 sm:h-6 w-auto">
                     </h1>
                     <p class="text-[10px] sm:text-[11px] text-slate-500">Karyawan</p>
                 </div>
