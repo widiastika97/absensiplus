@@ -5,9 +5,9 @@
                 {{-- <img src="{{ asset('public/images/logo.png') }}" alt="Logo KamiHadir" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-md shadow-blue-600/20 shrink-0 object-contain bg-white border border-slate-200"> --}}
                 <div class="flex items-center gap-2">
                     <img 
-                        src="{{ asset('public/images/logo.png') }}" 
+                        src="{{ asset('public/images/logo-with-text.png') }}" 
                         alt="KamiHadir" 
-                        class="h-7 w-7 object-contain border border-gray-200 rounded-md p-1"
+                        class="h-8 object-contain"
                     >
                     <span class="text-xs sm:text-sm font-bold text-slate-900 leading-tight">
                         Karyawan
